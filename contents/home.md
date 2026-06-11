@@ -1,20 +1,22 @@
 [![QianQNanami](https://img.shields.io/badge/QianQNanami-github-blue?logo=github)](https://github.com/QianQNanami)
 
-I'm currently pursuing a bachelor's degree at Huazhong University of Science and Technology (HUST), majoring in Computer Science and Technology. 
+I'm currently a PhD student at Shanghai Jiao Tong University (SJTU), majoring in Computer Science and Technology. I am a member of IMPACT co-supervised by Prof. [Fangxin Liu](https://mxhx7199.github.io/) and Prof. [Li Jiang](https://cs.sjtu.edu.cn/~jiangli/).
 
-I am admitted by Shanghai Jiao Tong University (SJTU) as a PhD student majoring in Computer Science and Technology at School of Computer, starting from September 2026. I am a member of IMPACT co-supervised by Prof. [Fangxin Liu](https://mxhx7199.github.io/) and Prof. [Li Jiang](https://cs.sjtu.edu.cn/~jiangli/).
+I received my bachelor's degree from Huazhong University of Science and Technology (HUST) in Computer Science and Technology in June 2026.
 
 #### Email
 
 liubainian@sjtu.edu.cn
 
 #### Education  
-**Huazhong University of Science and Technology (HUST)**, Bachelor of Computer Science and Technology (2022.9 – 2026.6(Expected))
+
+**Huazhong University of Science and Technology (HUST)**, Bachelor of Computer Science and Technology (2022.9 – 2026.6)
+
+**Shanghai Jiao Tong University (SJTU)**, PhD of Computer Science and Technology (2026.9 – Present)
 
 #### Research Interests
 
-- 3D Gaussian Splatting (3DGS) Compression and Acceleration
-- Large Language Models (LLMs) and their compression and acceleration
+- Efficient AI
 
 #### Social Position
 
