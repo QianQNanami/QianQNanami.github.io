@@ -20,6 +20,6 @@ liubainian@sjtu.edu.cn
 
 #### Social Position
 
-- President of HBOI Technical Committee (2022.10 - Present)
+- Program Chair of HBOI Technical Committee (2022.10 - Present)
 - Administrator of Luogu Online Judge (2022.7 - Present)
 - Lecturer of Luogu Netschool (2022.7 - Present)
