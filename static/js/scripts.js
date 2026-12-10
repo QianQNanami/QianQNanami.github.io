@@ -74,3 +74,28 @@ document.getElementById('copy-email').addEventListener('click', async () => {
     try { await navigator.clipboard.writeText(email); status.textContent = 'Email address copied.'; }
     catch { status.textContent = `Please copy manually: ${email}`; }
 });
+
+// Publication Markdown is loaded asynchronously, so delegate copy events.
+document.addEventListener('click', async (event) => {
+    const button = event.target.closest('button.bibtex-copy');
+    if (!button || button.disabled) return;
+    const citation = button.dataset.bibtex?.trim();
+    if (!citation) return;
+
+    const label = button.textContent;
+    button.disabled = true;
+    try {
+        await navigator.clipboard.writeText(citation);
+        button.dataset.copyState = 'copied';
+        button.textContent = 'Copied!';
+    } catch (error) {
+        console.error('Could not copy BibTeX:', error);
+        button.dataset.copyState = 'error';
+        button.textContent = 'Copy failed';
+    }
+    setTimeout(() => {
+        button.textContent = label;
+        delete button.dataset.copyState;
+        button.disabled = false;
+    }, 1500);
+});
