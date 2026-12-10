@@ -121,9 +121,9 @@ h1{font-size:64px}
 .publication-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
 .main-body .publication-resource{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border:1px solid #ced8c6;border-radius:5px;background:#f0f4eb;color:#35563f;font-size:12px;font-weight:500;line-height:1.6;text-decoration:none;transition:background .2s,border-color .2s}
 .publication-resource span{font-size:14px}
-.main-body .publication-resource[href]:hover{background:#e2ebda;border-color:#8ca47e}
-.main-body .publication-resource:not([href]){background:#f8f8f4;border-style:dashed;color:#7a8374;cursor:default}
-.publication-resource:not([href])::after{content:"Soon";font-size:9px;font-weight:400;color:#7a8374;border-left:1px solid #dce1d6;padding-left:7px;margin-left:2px}
+.main-body a.publication-resource[href]:hover,.main-body button.publication-resource:not(:disabled):hover{background:#e2ebda;border-color:#8ca47e}
+.main-body a.publication-resource:not([href]){background:#f8f8f4;border-style:dashed;color:#7a8374;cursor:default}
+a.publication-resource:not([href])::after{content:"Soon";font-size:9px;font-weight:400;color:#7a8374;border-left:1px solid #dce1d6;padding-left:7px;margin-left:2px}
 
 /* Compact avatar with the complete illustration visible. */
 .portrait{width:100%;max-width:310px;justify-self:center;border-radius:20px 20px 6px 6px;padding:12px 12px 0}
@@ -131,3 +131,32 @@ h1{font-size:64px}
 .portrait img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
 .portrait figcaption{font-size:14px;padding:17px 0}
 @media(max-width:680px){.portrait{max-width:260px}.portrait-frame{height:auto}}
+
+/* Publication resource icons: add resource-TYPE to publication-resource.
+   The label is ordinary HTML text; the icon is supplied by CSS. */
+.publication-resource::before{font-size:14px;line-height:1}
+.resource-github::before{content:"⌘"}
+.resource-arxiv::before{content:"↗"}
+.resource-project::before{content:"◈"}
+.resource-paper::before{content:"▤"}
+.resource-pdf::before{content:"▧"}
+.resource-bibtex::before{content:"❝"}
+.resource-video::before{content:"▷"}
+.resource-demo::before{content:"▣"}
+.resource-dataset::before{content:"▥"}
+.resource-model::before{content:"◉"}
+.resource-download::before{content:"↓"}
+.resource-slides::before{content:"▱"}
+.resource-poster::before{content:"☷"}
+.resource-supplementary::before{content:"≡"}
+.resource-openreview::before{content:"◇"}
+.resource-blog::before{content:"✎"}
+.resource-code::before{content:"⚙"}
+.resource-huggingface::before{content:"◎"}
+.resource-benchmark::before{content:"▦"}
+.resource-talk::before{content:"♫"}
+.main-body button.publication-resource{font-family:inherit;cursor:pointer}
+.main-body button.publication-resource:disabled{cursor:default}
+.main-body .publication-resource:focus-visible{outline:2px solid #35563f;outline-offset:3px}
+.resource-bibtex[data-copy-state="copied"]::before{content:"✓"}
+.resource-bibtex[data-copy-state="error"]::before{content:"!"}
