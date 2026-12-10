@@ -21,8 +21,7 @@
      <button class="publication-resource resource-bibtex bibtex-copy" type="button" aria-live="polite" data-bibtex="PASTE_YOUR_BIBTEX_HERE">BibTeX</button>
 -->
 <div class="publication-links" role="group" aria-label="Paper resources">
-<a class="publication-resource resource-github">GitHub</a>
+<a class="publication-resource resource-github" href="https://github.com/QianQNanami/MoG" target="_blank" rel="noopener noreferrer">GitHub</a>
 <a class="publication-resource resource-arxiv">arXiv</a>
-<a class="publication-resource resource-project">Project page</a>
 </div>
 </article>
