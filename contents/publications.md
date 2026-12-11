@@ -22,6 +22,6 @@
 -->
 <div class="publication-links" role="group" aria-label="Paper resources">
 <a class="publication-resource resource-github" href="https://github.com/QianQNanami/MoG" target="_blank" rel="noopener noreferrer">GitHub</a>
-<a class="publication-resource resource-arxiv">arXiv</a>
+<a class="publication-resource resource-arxiv" href="https://arxiv.org/abs/2612.16948" target="_blank" rel="noopener noreferrer">arXiv</a>
 </div>
 </article>
